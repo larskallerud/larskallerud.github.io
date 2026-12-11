@@ -4,7 +4,7 @@
 // Incrementing CACHE_VERSION will kick off the install event and force
 // previously cached resources to be updated from the network.
 /** @type {string} */
-const CACHE_VERSION = '1797021665|3972911';
+const CACHE_VERSION = '1797022435|3977873';
 /** @type {string} */
 const CACHE_PREFIX = 'HINDERBLOB-sw-cache-';
 const CACHE_NAME = CACHE_PREFIX + CACHE_VERSION;
